@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "/portofolio-kelvin.html"
+      "destination": "/portofolio.html"
     }
   ]
 }
